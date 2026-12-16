@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="space station.vcxproj" Id="aad8d660-7465-42ce-a15d-fad7c2d55f1a" />
+</Solution>
